@@ -24,7 +24,7 @@ Practica-en-papel/
 ├── LICENSE                            licencia MIT
 ├── README.md                          presentación de la actividad
 ├── docs/
-│   └── InformeEEST1_LPR2026_ACT09_QuirogaIan_v1.0.0.pdf   informe en formato APA 7
+│   └── InformeEEST1_LPR2026_ACT09_QuirogaIan_v1.1.0.pdf   informe en formato APA 7
 ├── src/
 │   └── main.cpp                       código de los 4 ejercicios con menú
 └── capturas/
