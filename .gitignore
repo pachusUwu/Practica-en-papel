@@ -1,0 +1,14 @@
+# Binarios / ejecutables
+*.exe
+*.out
+*.o
+*.obj
+
+# Entornos de desarrollo
+.vscode/
+.idea/
+
+# Archivos de sistema
+Thumbs.db
+desktop.ini
+.DS_Store
