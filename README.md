@@ -15,6 +15,7 @@ Cuatro ejercicios de lógica resueltos **primero en papel** (diagrama de flujo +
 - **Curso:** 5.º 3.ª
 - **Docentes:** Yamil Ganduglia y Mansilla York
 - **Repositorio:** https://github.com/pachusUwu/Practica-en-papel
+- **Repositorio en GitLab:** https://gitlab.com/pachusUwu/Practica-en-papel.git
 
 ## Estructura
 
